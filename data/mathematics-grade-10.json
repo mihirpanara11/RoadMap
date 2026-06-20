@@ -1,0 +1,391 @@
+{
+  "subject": "Mathematics",
+  "grade": 10,
+  "chapters": [
+    {
+      "id": "real-numbers",
+      "title": "Real Numbers",
+      "description": "Explore the properties of real numbers, including Euclid's division lemma and the fundamental theorem of arithmetic. Learn about rational and irrational numbers and their decimal expansions.",
+      "order": 1,
+      "prerequisites": [],
+      "difficulty": "Easy",
+      "estimatedTime": "5-6 Hours",
+      "weightage": "6 Marks (7.5%)",
+      "subtopics": [
+        "Euclid's Division Lemma",
+        "Fundamental Theorem of Arithmetic",
+        "Revisiting Irrational Numbers",
+        "Decimal Expansions"
+      ],
+      "resources": [
+        { "label": "NCERT PDF Chapter 1", "url": "https://ncert.nic.in/textbook.php?jemh1=1-15" },
+        { "label": "Video Explanation", "url": "https://www.youtube.com/results?search_query=class+10+real+numbers" },
+        { "label": "Practice Worksheet", "url": "#" }
+      ],
+      "subtopicDetails": [
+        {
+          "id": "intro-real-numbers",
+          "title": "Introduction to Number Systems",
+          "type": "info",
+          "description": "Quick refresher on Natural, Whole, Integers, Rational, and Irrational numbers before diving into Grade 10 topics.",
+          "notes": [
+            "Natural numbers (N): 1, 2, 3...",
+            "Whole numbers (W): 0, 1, 2, 3...",
+            "Integers (Z): -3, -2, -1, 0, 1, 2, 3...",
+            "Rational numbers (Q): Can be written as p/q, where q ≠ 0 and p, q are integers.",
+            "Irrational numbers (I): Cannot be written in p/q form (e.g. √2, √3, π)."
+          ],
+          "theoryLinks": [
+            { "label": "Khan Academy - Number Systems", "url": "https://www.khanacademy.org/math/class-10-math-in" }
+          ]
+        },
+        {
+          "id": "euclids-lemma",
+          "title": "Euclid's Division Lemma",
+          "type": "topic",
+          "description": "Learn the foundational lemma regarding divisibility of integers: a = bq + r.",
+          "notes": [
+            "Statement: Given positive integers a and b, there exist unique integers q and r satisfying a = bq + r, where 0 ≤ r < b.",
+            "Here, 'a' is the dividend, 'b' is the divisor, 'q' is the quotient, and 'r' is the remainder.",
+            "Used to find the HCF (Highest Common Factor) of two positive integers using Euclid's Division Algorithm.",
+            "Algorithm Step: Repeat division until r = 0. The divisor at that stage is the HCF."
+          ],
+          "theoryLinks": [
+            { "label": "NCERT online reading - Lemma", "url": "https://ncert.nic.in/textbook.php?jemh1=1-15" },
+            { "label": "GeeksforGeeks - Euclid's Algorithm", "url": "https://www.geeksforgeeks.org/euclids-division-lemma-and-algorithm/" }
+          ],
+          "prerequisites": ["intro-real-numbers"]
+        },
+        {
+          "id": "checkpoint-hcf",
+          "title": "Checkpoint: Calculate HCF",
+          "type": "checkpoint",
+          "description": "Test your mastery on finding HCF using Euclid's Division Algorithm before proceeding.",
+          "notes": [
+            "Practice task: Find HCF of 135 and 225.",
+            "Practice task: Find HCF of 867 and 255.",
+            "Self-Check: Can you express the HCF of two numbers as a linear combination of them?"
+          ],
+          "theoryLinks": [
+            { "label": "HCF Practice Quiz", "url": "#" }
+          ],
+          "prerequisites": ["euclids-lemma"]
+        },
+        {
+          "id": "fundamental-theorem",
+          "title": "Fundamental Theorem of Arithmetic",
+          "type": "topic",
+          "description": "Understand prime factorization and how every composite number has a unique factorization.",
+          "notes": [
+            "Statement: Every composite number can be expressed (factorized) as a product of primes, and this factorization is unique, apart from the order in which the prime factors occur.",
+            "HCF of two numbers = Product of the smallest power of each common prime factor.",
+            "LCM of two numbers = Product of the greatest power of each prime factor involved.",
+            "Crucial Formula: For any two positive integers a and b, HCF(a, b) × LCM(a, b) = a × b."
+          ],
+          "theoryLinks": [
+            { "label": "Khan Academy - Fundamental Theorem", "url": "https://www.khanacademy.org/math/class-10-math-in" },
+            { "label": "Cuemath - Prime Factorisation", "url": "https://www.cuemath.com/numbers/prime-factorization/" }
+          ],
+          "prerequisites": ["checkpoint-hcf"]
+        },
+        {
+          "id": "revisiting-irrational",
+          "title": "Revisiting Irrational Numbers",
+          "type": "topic",
+          "description": "Learn to rigorously prove that roots of primes (like √2, √3, √5) are irrational using contradiction.",
+          "notes": [
+            "Theorem: Let p be a prime number. If p divides a², then p divides a, where a is a positive integer.",
+            "Proof technique: Proof by Contradiction.",
+            "Assume √2 = p/q, where p and q are co-prime integers. Squaring gives 2q² = p², meaning 2 divides p² and thus 2 divides p. Substitute p = 2k to find 2 divides q. This contradicts that p, q are co-prime.",
+            "Sum or difference of a rational and an irrational number is always irrational."
+          ],
+          "theoryLinks": [
+            { "label": "Proof of Irrationality of √2", "url": "https://en.wikipedia.org/wiki/Theorem_on_the_irrationality_of_the_square_root_of_2" }
+          ],
+          "prerequisites": ["fundamental-theorem"]
+        },
+        {
+          "id": "decimal-expansion",
+          "title": "Decimal Expansions of Rational Numbers",
+          "type": "topic",
+          "description": "Determine whether a rational number has a terminating or non-terminating repeating decimal expansion without actual division.",
+          "notes": [
+            "Let x = p/q be a rational number. The decimal expansion of x terminates if the prime factorization of q is of the form 2ⁿ5ᵐ, where n and m are non-negative integers.",
+            "If q is not of the form 2ⁿ5ᵐ, the decimal expansion of x is non-terminating repeating (recurring).",
+            "Example: 3/8 = 3/(2³) = terminates. 1/7 = denominator contains 7, so non-terminating repeating."
+          ],
+          "theoryLinks": [
+            { "label": "Decimal Expansions Theory", "url": "https://www.mathopenref.com/decimals.html" }
+          ],
+          "prerequisites": ["revisiting-irrational"]
+        },
+        {
+          "id": "checkpoint-real-numbers-exam",
+          "title": "Real Numbers Exam Practice",
+          "type": "checkpoint",
+          "description": "Comprehensive practice with CBSE / board exam questions for Real Numbers.",
+          "notes": [
+            "Complete NCERT exercise 1.1 through 1.4.",
+            "Solve at least 5 previous year board questions.",
+            "Tip: Expect a 3-mark question proving irrationality of a number (like 3 + 2√5)."
+          ],
+          "theoryLinks": [
+            { "label": "CBSE PYQ Solution Video", "url": "https://www.youtube.com" }
+          ],
+          "prerequisites": ["decimal-expansion"]
+        }
+      ]
+    },
+    {
+      "id": "polynomials",
+      "title": "Polynomials",
+      "description": "Understand the geometric meaning of zeros of a polynomial, relationship between zeros and coefficients, and division algorithm for polynomials.",
+      "order": 2,
+      "prerequisites": ["real-numbers"],
+      "difficulty": "Easy",
+      "estimatedTime": "4-5 Hours",
+      "weightage": "4 Marks (5%)",
+      "subtopics": ["Zeros of a Polynomial", "Relationship between Zeros & Coefficients", "Division Algorithm"],
+      "resources": [
+        { "label": "NCERT PDF Chapter 2", "url": "#" },
+        { "label": "Video Explanation", "url": "#" },
+        { "label": "Practice Worksheet", "url": "#" }
+      ],
+      "subtopicDetails": [
+        {
+          "id": "poly-intro",
+          "title": "Refresher on Polynomials",
+          "type": "info",
+          "description": "Revise the degree, linear, quadratic, and cubic classifications from Grade 9.",
+          "notes": [
+            "An expression of the form p(x) = a_n x^n + ... + a_0.",
+            "Degree of polynomial: Highest power of x in p(x).",
+            "Linear: Degree 1 (ax + b). Quadratic: Degree 2 (ax² + bx + c). Cubic: Degree 3 (ax³ + bx² + cx + d)."
+          ],
+          "theoryLinks": [
+            { "label": "Khan Academy - Polynomials Intro", "url": "#" }
+          ]
+        },
+        {
+          "id": "geometric-meaning",
+          "title": "Geometric Meaning of Zeros",
+          "type": "topic",
+          "description": "Understand how the zeros of a polynomial relate to its graph intersecting the X-axis.",
+          "notes": [
+            "A real number k is a zero of p(x) if p(k) = 0.",
+            "Geometrically, the zeros of a polynomial p(x) are the x-coordinates of the points where the graph of y = p(x) intersects the x-axis.",
+            "A quadratic polynomial ax² + bx + c has a parabolic shape. It can have at most 2 zeros."
+          ],
+          "theoryLinks": [
+            { "label": "Geogebra Interactivities for Quadratics", "url": "https://www.geogebra.org" }
+          ],
+          "prerequisites": ["poly-intro"]
+        },
+        {
+          "id": "zeros-coefficients",
+          "title": "Relationship between Zeros & Coefficients",
+          "type": "topic",
+          "description": "Learn formulas connecting the sum and product of zeros with the coefficients of quadratic and cubic polynomials.",
+          "notes": [
+            "For a quadratic polynomial p(x) = ax² + bx + c, if α and β are the zeros:",
+            "Sum of zeros (α + β) = -b/a = -(Coefficient of x)/(Coefficient of x²)",
+            "Product of zeros (αβ) = c/a = Constant term / Coefficient of x²",
+            "A quadratic polynomial whose zeros are α and β is given by: k[x² - (α+β)x + αβ]."
+          ],
+          "theoryLinks": [
+            { "label": "Byju's - Relationship of Zeros", "url": "https://byjus.com" }
+          ],
+          "prerequisites": ["geometric-meaning"]
+        },
+        {
+          "id": "checkpoint-zeros",
+          "title": "Checkpoint: Quadratic Zeros",
+          "type": "checkpoint",
+          "description": "Practice finding zeros and forming quadratic equations.",
+          "notes": [
+            "Practice task: Find zeros of x² - 2x - 8 and verify coefficients.",
+            "Practice task: Form a quadratic polynomial with sum of zeros as -3 and product as 2."
+          ],
+          "theoryLinks": [
+            { "label": "Quadratic Zeros Online Solver", "url": "#" }
+          ],
+          "prerequisites": ["zeros-coefficients"]
+        },
+        {
+          "id": "division-algorithm-poly",
+          "title": "Division Algorithm for Polynomials",
+          "type": "topic",
+          "description": "Master the division of one polynomial by another and verify p(x) = g(x)q(x) + r(x).",
+          "notes": [
+            "If p(x) and g(x) are any two polynomials with g(x) ≠ 0, then we can find polynomials q(x) and r(x) such that: p(x) = g(x) × q(x) + r(x).",
+            "Here, either r(x) = 0 or degree of r(x) < degree of g(x).",
+            "Extremely useful to find remaining zeros of a cubic or bi-quadratic polynomial if some of its zeros are already given."
+          ],
+          "theoryLinks": [
+            { "label": "Algebra - Long Division of Polynomials", "url": "https://www.purplemath.com/modules/polydiv.htm" }
+          ],
+          "prerequisites": ["checkpoint-zeros"]
+        }
+      ]
+    },
+    {
+      "id": "linear-equations",
+      "title": "Pair of Linear Equations in Two Variables",
+      "description": "Learn to solve pairs of linear equations using graphical, substitution, elimination, and cross-multiplication methods.",
+      "order": 3,
+      "prerequisites": ["polynomials"],
+      "difficulty": "Medium",
+      "estimatedTime": "7-8 Hours",
+      "weightage": "6 Marks (7.5%)",
+      "subtopics": ["Graphical Method", "Substitution Method", "Elimination Method", "Cross-Multiplication Method", "Equations Reducible"],
+      "resources": [
+        { "label": "NCERT PDF Chapter 3", "url": "#" },
+        { "label": "Video Explanation", "url": "#" },
+        { "label": "Practice Worksheet", "url": "#" }
+      ]
+    },
+    {
+      "id": "quadratic-equations",
+      "title": "Quadratic Equations",
+      "description": "Master quadratic equations — factorisation, completing the square, and the quadratic formula. Also learn about the nature of roots.",
+      "order": 4,
+      "prerequisites": ["linear-equations", "polynomials"],
+      "subtopics": ["Factorisation Method", "Completing the Square", "Quadratic Formula", "Nature of Roots"],
+      "resources": [
+        { "label": "NCERT PDF Chapter 4", "url": "#" },
+        { "label": "Video Explanation", "url": "#" },
+        { "label": "Practice Worksheet", "url": "#" }
+      ]
+    },
+    {
+      "id": "arithmetic-progressions",
+      "title": "Arithmetic Progressions",
+      "description": "Understand arithmetic progressions, nth term formula, sum of n terms, and applications in real-life problems.",
+      "order": 5,
+      "prerequisites": ["quadratic-equations"],
+      "subtopics": ["General Form of AP", "nth Term of AP", "Sum of n Terms", "Applications"],
+      "resources": [
+        { "label": "NCERT PDF Chapter 5", "url": "#" },
+        { "label": "Video Explanation", "url": "#" },
+        { "label": "Practice Worksheet", "url": "#" }
+      ]
+    },
+    {
+      "id": "triangles",
+      "title": "Triangles",
+      "description": "Dive into similarity of triangles, basic proportionality theorem, Pythagoras theorem, and their applications.",
+      "order": 6,
+      "prerequisites": ["polynomials"],
+      "subtopics": ["Similar Figures", "Basic Proportionality Theorem", "Criteria for Similarity", "Pythagoras Theorem"],
+      "resources": [
+        { "label": "NCERT PDF Chapter 6", "url": "#" },
+        { "label": "Video Explanation", "url": "#" },
+        { "label": "Practice Worksheet", "url": "#" }
+      ]
+    },
+    {
+      "id": "coordinate-geometry",
+      "title": "Coordinate Geometry",
+      "description": "Learn about the Cartesian plane, distance formula, section formula, and area of a triangle using coordinates.",
+      "order": 7,
+      "prerequisites": ["triangles", "linear-equations"],
+      "subtopics": ["Cartesian System", "Distance Formula", "Section Formula", "Area of Triangle"],
+      "resources": [
+        { "label": "NCERT PDF Chapter 7", "url": "#" },
+        { "label": "Video Explanation", "url": "#" },
+        { "label": "Practice Worksheet", "url": "#" }
+      ]
+    },
+    {
+      "id": "trigonometry",
+      "title": "Introduction to Trigonometry",
+      "description": "Understand trigonometric ratios, trigonometric identities, and their relationships. Build a strong foundation for higher trigonometry.",
+      "order": 8,
+      "prerequisites": ["triangles"],
+      "subtopics": ["Trigonometric Ratios", "Trigonometric Identities", "Ratios of Complementary Angles"],
+      "resources": [
+        { "label": "NCERT PDF Chapter 8", "url": "#" },
+        { "label": "Video Explanation", "url": "#" },
+        { "label": "Practice Worksheet", "url": "#" }
+      ]
+    },
+    {
+      "id": "applications-trigonometry",
+      "title": "Some Applications of Trigonometry",
+      "description": "Apply trigonometry to real-world problems — heights and distances, angle of elevation and depression.",
+      "order": 9,
+      "prerequisites": ["trigonometry"],
+      "subtopics": ["Angle of Elevation", "Angle of Depression", "Heights and Distances"],
+      "resources": [
+        { "label": "NCERT PDF Chapter 9", "url": "#" },
+        { "label": "Video Explanation", "url": "#" },
+        { "label": "Practice Worksheet", "url": "#" }
+      ]
+    },
+    {
+      "id": "circles",
+      "title": "Circles",
+      "description": "Study the properties of tangents to a circle, number of tangents from a point, and related theorems.",
+      "order": 10,
+      "prerequisites": ["triangles"],
+      "subtopics": ["Tangents to a Circle", "Number of Tangents", "Tangent Properties"],
+      "resources": [
+        { "label": "NCERT PDF Chapter 10", "url": "#" },
+        { "label": "Video Explanation", "url": "#" },
+        { "label": "Practice Worksheet", "url": "#" }
+      ]
+    },
+    {
+      "id": "areas-circles",
+      "title": "Areas Related to Circles",
+      "description": "Calculate areas of sectors, segments, and combinations of plane figures involving circles.",
+      "order": 11,
+      "prerequisites": ["circles"],
+      "subtopics": ["Sectors and Segments", "Combined Figures", "Area of Circle"],
+      "resources": [
+        { "label": "NCERT PDF Chapter 11", "url": "#" },
+        { "label": "Video Explanation", "url": "#" },
+        { "label": "Practice Worksheet", "url": "#" }
+      ]
+    },
+    {
+      "id": "surface-volumes",
+      "title": "Surface Areas and Volumes",
+      "description": "Find surface areas and volumes of combinations of solids like cubes, cylinders, cones, and spheres.",
+      "order": 12,
+      "prerequisites": ["areas-circles"],
+      "subtopics": ["Surface Area of Solids", "Volume of Solids", "Conversion of Solids"],
+      "resources": [
+        { "label": "NCERT PDF Chapter 12", "url": "#" },
+        { "label": "Video Explanation", "url": "#" },
+        { "label": "Practice Worksheet", "url": "#" }
+      ]
+    },
+    {
+      "id": "statistics",
+      "title": "Statistics",
+      "description": "Calculate mean, median, mode of grouped data, and understand cumulative frequency graphs (ogives).",
+      "order": 13,
+      "prerequisites": ["surface-volumes"],
+      "subtopics": ["Mean of Grouped Data", "Mode of Grouped Data", "Median of Grouped Data", "Ogive Curves"],
+      "resources": [
+        { "label": "NCERT PDF Chapter 13", "url": "#" },
+        { "label": "Video Explanation", "url": "#" },
+        { "label": "Practice Worksheet", "url": "#" }
+      ]
+    },
+    {
+      "id": "probability",
+      "title": "Probability",
+      "description": "Understand theoretical probability, complementary events, and dice/coin/card-based probability problems.",
+      "order": 14,
+      "prerequisites": ["statistics"],
+      "subtopics": ["Theoretical Probability", "Complementary Events", "Coin, Dice & Card Problems"],
+      "resources": [
+        { "label": "NCERT PDF Chapter 14", "url": "#" },
+        { "label": "Video Explanation", "url": "#" },
+        { "label": "Practice Worksheet", "url": "#" }
+      ]
+    }
+  ]
+}

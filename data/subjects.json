@@ -1,0 +1,39 @@
+{
+  "subjects": [
+    {
+      "id": "mathematics",
+      "name": "Mathematics",
+      "description": "From numbers to calculus — build a strong foundation in mathematical thinking",
+      "icon": "Calculator",
+      "grades": [6, 7, 8, 9, 10, 11, 12]
+    },
+    {
+      "id": "science",
+      "name": "Science",
+      "description": "Explore physics, chemistry, and biology through structured roadmaps",
+      "icon": "FlaskConical",
+      "grades": [6, 7, 8, 9, 10, 11, 12]
+    },
+    {
+      "id": "social-studies",
+      "name": "Social Studies",
+      "description": "Understand history, geography, civics and economics",
+      "icon": "Globe",
+      "grades": [6, 7, 8, 9, 10]
+    },
+    {
+      "id": "english",
+      "name": "English",
+      "description": "Improve grammar, writing, reading comprehension and literature",
+      "icon": "BookOpen",
+      "grades": [6, 7, 8, 9, 10, 11, 12]
+    },
+    {
+      "id": "computer-science",
+      "name": "Computer Science",
+      "description": "Learn programming, computational thinking and digital literacy",
+      "icon": "Monitor",
+      "grades": [6, 7, 8, 9, 10, 11, 12]
+    }
+  ]
+}

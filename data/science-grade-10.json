@@ -1,0 +1,359 @@
+{
+  "subject": "Science",
+  "grade": 10,
+  "chapters": [
+    {
+      "id": "chemical-reactions",
+      "title": "Chemical Reactions and Equations",
+      "description": "Learn about different types of chemical reactions, how to write and balance chemical equations, and observe the signs of chemical changes.",
+      "order": 1,
+      "prerequisites": [],
+      "difficulty": "Medium",
+      "estimatedTime": "6-7 Hours",
+      "weightage": "5 Marks (6.25%)",
+      "subtopics": [
+        "Types of Reactions",
+        "Balancing Equations",
+        "Oxidation and Reduction",
+        "Corrosion and Rancidity"
+      ],
+      "resources": [
+        { "label": "NCERT PDF Chapter 1", "url": "https://ncert.nic.in/textbook.php?jesc1=1-13" },
+        { "label": "Video Explanation", "url": "#" },
+        { "label": "Practice Worksheet", "url": "#" }
+      ],
+      "subtopicDetails": [
+        {
+          "id": "chem-intro",
+          "title": "Physical vs Chemical Changes",
+          "type": "info",
+          "description": "Recall how physical changes (reversible, no new substance) differ from chemical changes (irreversible, new substance created).",
+          "notes": [
+            "Physical changes: State changes, dissolving, tearing paper. No composition change.",
+            "Chemical changes: Rusting of iron, digestion of food, combustion of fuel. Composition changes.",
+            "Evidence of a chemical reaction: Change in state, change in colour, evolution of a gas, change in temperature."
+          ],
+          "theoryLinks": [
+            { "label": "Byju's - Physical and Chemical Changes", "url": "https://byjus.com" }
+          ]
+        },
+        {
+          "id": "chem-equations",
+          "title": "Writing & Balancing Equations",
+          "type": "topic",
+          "description": "Learn to translate word equations into skeletal chemical equations and balance them using the hit-and-trial method.",
+          "notes": [
+            "Chemical equation: Symbolic representation of a chemical reaction using symbols and formulae of substances.",
+            "Law of Conservation of Mass: Mass can neither be created nor destroyed in a chemical reaction. Hence, total atoms on Reactant side must equal Product side.",
+            "Hit-and-trial method: Balancing atoms of each element one by one by changing coefficients, never changing chemical formulas."
+          ],
+          "theoryLinks": [
+            { "label": "Khan Academy - Balancing Chemical Equations", "url": "https://www.khanacademy.org" }
+          ],
+          "prerequisites": ["chem-intro"]
+        },
+        {
+          "id": "checkpoint-balancing",
+          "title": "Checkpoint: Balance Equations",
+          "type": "checkpoint",
+          "description": "Put your balancing skills to the test with multiple essential equations.",
+          "notes": [
+            "Practice task: Fe + H2O → Fe3O4 + H2. Balance it!",
+            "Practice task: HNO3 + Ca(OH)2 → Ca(NO3)2 + H2O. Balance it!",
+            "Ensure you state the physical states (s, l, g, aq) to make it highly informative."
+          ],
+          "theoryLinks": [
+            { "label": "Interactive Balancing Game", "url": "https://phet.colorado.edu/en/simulations/balancing-chemical-equations" }
+          ],
+          "prerequisites": ["chem-equations"]
+        },
+        {
+          "id": "types-of-reactions",
+          "title": "Core Types of Chemical Reactions",
+          "type": "topic",
+          "description": "Understand the main classes of reactions: Combination, Decomposition, Displacement, and Double Displacement.",
+          "notes": [
+            "1. Combination: Two or more reactants combine to form a single product. E.g. burning of coal (C + O2 → CO2).",
+            "2. Decomposition: A single reactant breaks down into multiple simpler products. Can be thermal, electrolytic, or photolytic decomposition.",
+            "3. Displacement: A more reactive element displaces a less reactive element from its salt solution. E.g. Fe + CuSO4 → FeSO4 + Cu.",
+            "4. Double Displacement: Exchange of ions between reactants to form new compounds, often forming a precipitate."
+          ],
+          "theoryLinks": [
+            { "label": "Toppr - Types of Chemical Reactions", "url": "https://www.toppr.com" }
+          ],
+          "prerequisites": ["checkpoint-balancing"]
+        },
+        {
+          "id": "redox-reactions",
+          "title": "Oxidation, Reduction & Redox",
+          "type": "topic",
+          "description": "Study reactions involving the gain or loss of oxygen and hydrogen.",
+          "notes": [
+            "Oxidation: Gain of oxygen or loss of hydrogen during a reaction.",
+            "Reduction: Loss of oxygen or gain of hydrogen during a reaction.",
+            "Redox Reaction: A reaction in which both oxidation and reduction occur simultaneously. E.g. CuO + H2 + Heat → Cu + H2O (CuO is reduced, H2 is oxidized)."
+          ],
+          "theoryLinks": [
+            { "label": "Wikipedia - Redox Reactions", "url": "https://en.wikipedia.org/wiki/Redox" }
+          ],
+          "prerequisites": ["types-of-reactions"]
+        },
+        {
+          "id": "corrosion-rancidity",
+          "title": "Corrosion and Rancidity",
+          "type": "topic",
+          "description": "Learn the practical effects of oxidation in daily life and how to prevent them.",
+          "notes": [
+            "Corrosion: Gradual eating up of metals by action of air, moisture, or chemicals. E.g. rusting of iron (hydrated ferric oxide), black coating on silver, green coating on copper.",
+            "Rancidity: Oxidation of fats and oils in food leading to bad smell and taste.",
+            "Prevention: Galvanization, painting, using anti-oxidants (BHA, BHT), packing food in Nitrogen gas bags."
+          ],
+          "theoryLinks": [
+            { "label": "NCERT Theory on Rancidity", "url": "#" }
+          ],
+          "prerequisites": ["redox-reactions"]
+        },
+        {
+          "id": "checkpoint-reactions-exam",
+          "title": "Chemical Reactions Board Checkpoint",
+          "type": "checkpoint",
+          "description": "Assess your understanding of chemical reactions with CBSE board-style questions.",
+          "notes": [
+            "Identify the oxidizing and reducing agents in: MnO2 + 4HCl → MnCl2 + 2H2O + Cl2.",
+            "Why do we store silver chloride in dark colored bottles? (Photolytic decomposition prevention!)",
+            "What happens chemically when quicklime is added to water? (Exothermic combination reaction!)"
+          ],
+          "theoryLinks": [
+            { "label": "CBSE Grade 10 Science Practice Test", "url": "#" }
+          ],
+          "prerequisites": ["corrosion-rancidity"]
+        }
+      ]
+    },
+    {
+      "id": "acids-bases-salts",
+      "title": "Acids, Bases and Salts",
+      "description": "Understand the properties of acids and bases, pH scale, indicators, and the formation and uses of common salts.",
+      "order": 2,
+      "prerequisites": ["chemical-reactions"],
+      "difficulty": "Medium",
+      "estimatedTime": "7 Hours",
+      "weightage": "6 Marks (7.5%)",
+      "subtopics": ["Acids and Bases Properties", "pH Scale", "Indicators", "Common Salts and Their Uses"],
+      "resources": [
+        { "label": "NCERT PDF Chapter 2", "url": "#" },
+        { "label": "Video Explanation", "url": "#" },
+        { "label": "Practice Worksheet", "url": "#" }
+      ],
+      "subtopicDetails": [
+        {
+          "id": "indicators",
+          "title": "Chemical Indicators",
+          "type": "info",
+          "description": "Introduction to substances that change colour or odour in acidic or basic media.",
+          "notes": [
+            "Natural indicators: Litmus (purple dye from Lichens), Turmeric.",
+            "Synthetic indicators: Methyl orange, Phenolphthalein (pink in base, colourless in acid).",
+            "Olfactory indicators: Onion, vanilla essence, clove oil (odour changes in acid/base)."
+          ],
+          "theoryLinks": [
+            { "label": "pH and Indicators Study Guide", "url": "#" }
+          ]
+        },
+        {
+          "id": "acid-base-chemical",
+          "title": "Chemical Properties of Acids & Bases",
+          "type": "topic",
+          "description": "Study the key chemical reactions of acids and bases with metals, metal carbonates, and with each other.",
+          "notes": [
+            "Acid + Metal → Salt + Hydrogen gas (Pop sound test for H2 gas).",
+            "Acid + Metal Carbonate/Bicarbonate → Salt + Carbon Dioxide + Water (Lime water turns milky test for CO2).",
+            "Neutralisation Reaction: Acid + Base → Salt + Water (Exothermic process)."
+          ],
+          "theoryLinks": [
+            { "label": "Science Learning - Neutralisation", "url": "#" }
+          ],
+          "prerequisites": ["indicators"]
+        },
+        {
+          "id": "ph-scale",
+          "title": "The pH Scale & Its Importance",
+          "type": "topic",
+          "description": "Understand pH as a measure of hydrogen ion concentration and its significance in daily life.",
+          "notes": [
+            "pH = negative logarithm of H+ concentration (scale from 0 to 14).",
+            "pH < 7 is acidic, pH = 7 is neutral, pH > 7 is basic.",
+            "Importance of pH in everyday life: Soil health, self-defense of animals/plants (bee sting contains formic acid), tooth decay starts below 5.5."
+          ],
+          "theoryLinks": [
+            { "label": "pH Scale Explained", "url": "https://en.wikipedia.org/wiki/PH" }
+          ],
+          "prerequisites": ["acid-base-chemical"]
+        },
+        {
+          "id": "checkpoint-salts",
+          "title": "Salts & Chemical Compounds Checkpoint",
+          "type": "checkpoint",
+          "description": "Learn formulas, preparation methods, and daily uses of key commercial salts.",
+          "notes": [
+            "1. Sodium Hydroxide (NaOH): Chlor-alkali process.",
+            "2. Bleaching Powder (CaOCl2): Treatment of dry slaked lime with chlorine.",
+            "3. Baking Soda (NaHCO3): Solvay process, used as antacid and in baking.",
+            "4. Washing Soda (Na2CO3.10H2O): Recrystallisation of sodium carbonate.",
+            "5. Plaster of Paris (CaSO4.1/2H2O): Heating Gypsum at 373K. Must be stored in moisture-proof containers!"
+          ],
+          "theoryLinks": [
+            { "label": "NCERT Salts Preparation Table", "url": "#" }
+          ],
+          "prerequisites": ["ph-scale"]
+        }
+      ]
+    },
+    {
+      "id": "metals-nonmetals",
+      "title": "Metals and Non-metals",
+      "description": "Explore the physical and chemical properties of metals and non-metals, reactivity series, and extraction of metals.",
+      "order": 3,
+      "prerequisites": ["acids-bases-salts"],
+      "difficulty": "Hard",
+      "estimatedTime": "8 Hours",
+      "weightage": "7 Marks (8.75%)",
+      "subtopics": ["Physical Properties", "Chemical Properties", "Reactivity Series", "Extraction of Metals", "Corrosion"],
+      "resources": [
+        { "label": "NCERT PDF Chapter 3", "url": "#" },
+        { "label": "Video Explanation", "url": "#" },
+        { "label": "Practice Worksheet", "url": "#" }
+      ]
+    },
+    {
+      "id": "carbon-compounds",
+      "title": "Carbon and Its Compounds",
+      "description": "Study the versatile nature of carbon, covalent bonding, homologous series, and functional groups in organic compounds.",
+      "order": 4,
+      "prerequisites": ["metals-nonmetals"],
+      "subtopics": ["Covalent Bonding", "Versatile Nature of Carbon", "Homologous Series", "Functional Groups", "Soaps and Detergents"],
+      "resources": [
+        { "label": "NCERT PDF Chapter 4", "url": "#" },
+        { "label": "Video Explanation", "url": "#" },
+        { "label": "Practice Worksheet", "url": "#" }
+      ]
+    },
+    {
+      "id": "life-processes",
+      "title": "Life Processes",
+      "description": "Understand essential life processes — nutrition, respiration, transportation, and excretion in plants and animals.",
+      "order": 5,
+      "prerequisites": [],
+      "subtopics": ["Nutrition (Autotrophic & Heterotrophic)", "Respiration", "Transportation in Humans & Plants", "Excretion"],
+      "resources": [
+        { "label": "NCERT PDF Chapter 5", "url": "#" },
+        { "label": "Video Explanation", "url": "#" },
+        { "label": "Practice Worksheet", "url": "#" }
+      ]
+    },
+    {
+      "id": "control-coordination",
+      "title": "Control and Coordination",
+      "description": "Learn about the nervous system, reflex actions, hormones in animals and plants, and coordination mechanisms.",
+      "order": 6,
+      "prerequisites": ["life-processes"],
+      "subtopics": ["Nervous System", "Reflex Actions", "Hormones in Animals", "Plant Hormones & Movements"],
+      "resources": [
+        { "label": "NCERT PDF Chapter 6", "url": "#" },
+        { "label": "Video Explanation", "url": "#" },
+        { "label": "Practice Worksheet", "url": "#" }
+      ]
+    },
+    {
+      "id": "reproduction",
+      "title": "How do Organisms Reproduce?",
+      "description": "Explore asexual and sexual reproduction in plants and animals, and understand the importance of reproduction.",
+      "order": 7,
+      "prerequisites": ["control-coordination"],
+      "subtopics": ["Asexual Reproduction", "Sexual Reproduction in Plants", "Sexual Reproduction in Humans", "Reproductive Health"],
+      "resources": [
+        { "label": "NCERT PDF Chapter 7", "url": "#" },
+        { "label": "Video Explanation", "url": "#" },
+        { "label": "Practice Worksheet", "url": "#" }
+      ]
+    },
+    {
+      "id": "heredity-evolution",
+      "title": "Heredity and Evolution",
+      "description": "Understand how traits are inherited, Mendel's experiments, sex determination, and the evidence for evolution.",
+      "order": 8,
+      "prerequisites": ["reproduction"],
+      "subtopics": ["Mendel's Experiments", "Inherited Traits", "Sex Determination", "Evolution & Speciation", "Fossils"],
+      "resources": [
+        { "label": "NCERT PDF Chapter 8", "url": "#" },
+        { "label": "Video Explanation", "url": "#" },
+        { "label": "Practice Worksheet", "url": "#" }
+      ]
+    },
+    {
+      "id": "light-reflection",
+      "title": "Light – Reflection and Refraction",
+      "description": "Study the laws of reflection and refraction, spherical mirrors, lens formula, and the power of a lens.",
+      "order": 9,
+      "prerequisites": [],
+      "subtopics": ["Reflection by Spherical Mirrors", "Mirror Formula", "Refraction", "Lens Formula", "Power of Lens"],
+      "resources": [
+        { "label": "NCERT PDF Chapter 9", "url": "#" },
+        { "label": "Video Explanation", "url": "#" },
+        { "label": "Practice Worksheet", "url": "#" }
+      ]
+    },
+    {
+      "id": "human-eye",
+      "title": "The Human Eye and the Colourful World",
+      "description": "Understand the structure of the human eye, defects of vision, dispersion of light, and atmospheric refraction.",
+      "order": 10,
+      "prerequisites": ["light-reflection"],
+      "subtopics": ["Structure of Human Eye", "Defects of Vision", "Dispersion of Light", "Rainbow Formation", "Atmospheric Refraction"],
+      "resources": [
+        { "label": "NCERT PDF Chapter 10", "url": "#" },
+        { "label": "Video Explanation", "url": "#" },
+        { "label": "Practice Worksheet", "url": "#" }
+      ]
+    },
+    {
+      "id": "electricity",
+      "title": "Electricity",
+      "description": "Learn about electric current, potential difference, Ohm's law, resistance, series and parallel circuits, and heating effect.",
+      "order": 11,
+      "prerequisites": [],
+      "subtopics": ["Electric Current & Circuit", "Ohm's Law", "Resistance & Resistivity", "Series & Parallel Circuits", "Heating Effect"],
+      "resources": [
+        { "label": "NCERT PDF Chapter 11", "url": "#" },
+        { "label": "Video Explanation", "url": "#" },
+        { "label": "Practice Worksheet", "url": "#" }
+      ]
+    },
+    {
+      "id": "magnetic-effects",
+      "title": "Magnetic Effects of Electric Current",
+      "description": "Understand magnetic effects, electromagnetic induction, electric motors, and generators.",
+      "order": 12,
+      "prerequisites": ["electricity"],
+      "subtopics": ["Magnetic Field & Field Lines", "Force on Current-Carrying Conductor", "Electromagnetic Induction", "Electric Motor & Generator"],
+      "resources": [
+        { "label": "NCERT PDF Chapter 12", "url": "#" },
+        { "label": "Video Explanation", "url": "#" },
+        { "label": "Practice Worksheet", "url": "#" }
+      ]
+    },
+    {
+      "id": "environment",
+      "title": "Our Environment",
+      "description": "Learn about ecosystems, food chains and webs, environmental problems, and waste management.",
+      "order": 13,
+      "prerequisites": ["life-processes"],
+      "subtopics": ["Ecosystem Structure", "Food Chains & Webs", "Ozone Layer", "Waste Management"],
+      "resources": [
+        { "label": "NCERT PDF Chapter 13", "url": "#" },
+        { "label": "Video Explanation", "url": "#" },
+        { "label": "Practice Worksheet", "url": "#" }
+      ]
+    }
+  ]
+}

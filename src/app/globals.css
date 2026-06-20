@@ -2,26 +2,102 @@
 @tailwind components;
 @tailwind utilities;
 
+@import "reactflow/dist/style.css";
+
 :root {
   --background: #ffffff;
   --foreground: #171717;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
 body {
   color: var(--foreground);
   background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
 }
 
-@layer utilities {
-  .text-balance {
-    text-wrap: balance;
+.react-flow__node {
+  cursor: pointer;
+}
+
+/* Base custom nodes style mimicking roadmap.sh */
+.react-flow__node-subtopic {
+  border-radius: 8px;
+  padding: 10px 16px;
+  font-size: 13px;
+  font-weight: 700;
+  border: 2px solid #0f172a; /* bold dark outline */
+  transition: all 0.2s;
+  min-width: 170px;
+  text-align: center;
+  box-shadow: 2px 2px 0px #0f172a; /* flat flat retro shadow like roadmap.sh */
+}
+
+.react-flow__node-subtopic:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0px #0f172a;
+}
+
+/* Topic Node (Yellow boxes) */
+.react-flow__node-subtopic.type-topic.status-not-started {
+  background: #fef08a; /* Soft bright yellow */
+  border-color: #0f172a;
+  color: #0f172a;
+}
+
+.react-flow__node-subtopic.type-topic.status-learning {
+  background: #fef08a;
+  border-color: #eab308; /* glowing border for learning */
+  color: #0f172a;
+  box-shadow: 0 0 10px rgba(234, 179, 8, 0.4);
+}
+
+.react-flow__node-subtopic.type-topic.status-done {
+  background: #86efac; /* bright encouraging green */
+  border-color: #166534;
+  color: #166534;
+  box-shadow: 2px 2px 0px #166534;
+}
+
+/* Checkpoint Node (Dark grey / Black boxes) */
+.react-flow__node-subtopic.type-checkpoint {
+  border-radius: 8px;
+  background: #1e293b; /* slate 800 */
+  border-color: #0f172a;
+  color: #f1f5f9;
+  font-weight: 600;
+}
+
+.react-flow__node-subtopic.type-checkpoint.status-done {
+  background: #14532d; /* deep dark green for completed checkpoints */
+  border-color: #166534;
+  color: #bbf7d0;
+  box-shadow: 2px 2px 0px #166534;
+}
+
+/* Info Node (Plain light box for warnings / refeshers) */
+.react-flow__node-subtopic.type-info {
+  background: #ffffff;
+  border-color: #64748b;
+  border-style: dashed;
+  color: #475569;
+  font-weight: 500;
+  box-shadow: 2px 2px 0px #64748b;
+}
+
+/* Left drawer slide-in animation */
+@keyframes slideRight {
+  from {
+    transform: translateX(-100%);
   }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.animate-slide-right {
+  animation: slideRight 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Scale-up on hover animation */
+.scale-102 {
+  transform: scale(1.02);
 }

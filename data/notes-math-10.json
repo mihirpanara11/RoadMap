@@ -1,0 +1,127 @@
+{
+  "subject": "Mathematics",
+  "grade": 10,
+  "notes": [
+    {
+      "chapterId": "real-numbers",
+      "notes": [
+        "Euclid's Division Lemma: a = bq + r, where 0 ≤ r < b",
+        "Fundamental Theorem of Arithmetic: Every composite number can be expressed uniquely as a product of primes",
+        "If a prime p divides a², then p also divides a"
+      ],
+      "links": [
+        { "label": "NCERT Solutions - Real Numbers", "url": "#" },
+        { "label": "Important Theorems Summary", "url": "#" }
+      ]
+    },
+    {
+      "chapterId": "polynomials",
+      "notes": [
+        "Degree of a polynomial is the highest power of the variable",
+        "For ax² + bx + c, sum of zeros = -b/a, product = c/a",
+        "Division algorithm: p(x) = g(x) × q(x) + r(x)"
+      ],
+      "links": [
+        { "label": "Polynomial Formulas Cheat Sheet", "url": "#" },
+        { "label": "NCERT Exemplar Solutions", "url": "#" }
+      ]
+    },
+    {
+      "chapterId": "linear-equations",
+      "notes": [
+        "A pair of equations a₁x + b₁y + c₁ = 0 and a₂x + b₂y + c₂ = 0 has a unique solution if a₁/a₂ ≠ b₁/b₂",
+        "Inconsistent (no solution) if a₁/a₂ = b₁/b₂ ≠ c₁/c₂",
+        "Consistent with infinite solutions if a₁/a₂ = b₁/b₂ = c₁/c₂"
+      ],
+      "links": [
+        { "label": "Graphical Method Examples", "url": "#" },
+        { "label": "Cross-Multiplication Formula", "url": "#" }
+      ]
+    },
+    {
+      "chapterId": "quadratic-equations",
+      "notes": [
+        "Standard form: ax² + bx + c = 0 (a ≠ 0)",
+        "Discriminant D = b² - 4ac",
+        "D > 0 → two distinct real roots; D = 0 → equal roots; D < 0 → no real roots"
+      ],
+      "links": [
+        { "label": "Quadratic Formula Practice", "url": "#" },
+        { "label": "Nature of Roots Problems", "url": "#" }
+      ]
+    },
+    {
+      "chapterId": "arithmetic-progressions",
+      "notes": [
+        "nth term: aₙ = a + (n-1)d",
+        "Sum of n terms: Sₙ = n/2[2a + (n-1)d] = n/2(a + l)",
+        "l = last term"
+      ],
+      "links": [
+        { "label": "AP Formulas Summary", "url": "#" },
+        { "label": "NCERT Exemplar - AP", "url": "#" }
+      ]
+    },
+    {
+      "chapterId": "triangles",
+      "notes": [
+        "Basic Proportionality Theorem: If a line is drawn parallel to one side of a triangle, it divides the other two sides proportionally",
+        "AAA, SSS, SAS criteria for similarity",
+        "Pythagoras: In a right triangle, (hypotenuse)² = (base)² + (perpendicular)²"
+      ],
+      "links": [
+        { "label": "Similarity Theorems Proof", "url": "#" },
+        { "label": "Pythagoras Theorem Problems", "url": "#" }
+      ]
+    },
+    {
+      "chapterId": "coordinate-geometry",
+      "notes": [
+        "Distance formula: d = √[(x₂-x₁)² + (y₂-y₁)²]",
+        "Section formula point = [(m₁x₂ + m₂x₁)/(m₁+m₂), (m₁y₂ + m₂y₁)/(m₁+m₂)]",
+        "Area of triangle = ½|x₁(y₂-y₃) + x₂(y₃-y₁) + x₃(y₁-y₂)|"
+      ],
+      "links": [
+        { "label": "Coordinate Geometry Formulas", "url": "#" },
+        { "label": "Section Formula Examples", "url": "#" }
+      ]
+    },
+    {
+      "chapterId": "trigonometry",
+      "notes": [
+        "sin θ = opposite/hypotenuse, cos θ = adjacent/hypotenuse, tan θ = opposite/adjacent",
+        "sin²θ + cos²θ = 1, sec²θ - tan²θ = 1, cosec²θ - cot²θ = 1",
+        "Trig ratios of 0°, 30°, 45°, 60°, 90°"
+      ],
+      "links": [
+        { "label": "Trig Ratio Table", "url": "#" },
+        { "label": "Identity Proofs", "url": "#" }
+      ]
+    },
+    {
+      "chapterId": "statistics",
+      "notes": [
+        "Mean by direct method: x̄ = Σfᵢxᵢ/Σfᵢ",
+        "Mean by assumed mean method: x̄ = a + Σfᵢdᵢ/Σfᵢ",
+        "Mode = l + [(f₁-f₀)/(2f₁-f₀-f₂)]×h",
+        "Median = l + [(n/2-cf)/f]×h"
+      ],
+      "links": [
+        { "label": "Statistics Formulas", "url": "#" },
+        { "label": "Ogive Curve Notes", "url": "#" }
+      ]
+    },
+    {
+      "chapterId": "probability",
+      "notes": [
+        "P(E) = Number of favorable outcomes / Total number of outcomes",
+        "0 ≤ P(E) ≤ 1",
+        "P(E) + P(not E) = 1"
+      ],
+      "links": [
+        { "label": "Probability Problems", "url": "#" },
+        { "label": "Dice and Cards Summary", "url": "#" }
+      ]
+    }
+  ]
+}
