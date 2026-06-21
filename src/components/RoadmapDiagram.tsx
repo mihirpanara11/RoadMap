@@ -11,6 +11,7 @@ import ReactFlow, {
   MarkerType,
   NodeProps,
   Position,
+  Handle,
 } from "reactflow";
 import "reactflow/dist/style.css";
 import type { Chapter, ChapterStatus, SubtopicProgress, SubtopicDetail } from "@/lib/types";
@@ -30,8 +31,10 @@ function SubtopicNode({ data }: NodeProps) {
   const typeClass = `type-${data.type || "topic"}`;
   
   return (
-    <div className={`react-flow__node-subtopic ${typeClass} ${statusClass}`}>
+    <div className={`react-flow__node-subtopic ${typeClass} ${statusClass} relative`}>
+      <Handle type="target" position={Position.Top} style={{ opacity: 0, width: 0, height: 0, pointerEvents: "none" }} />
       {data.label}
+      <Handle type="source" position={Position.Bottom} style={{ opacity: 0, width: 0, height: 0, pointerEvents: "none" }} />
     </div>
   );
 }
@@ -121,31 +124,21 @@ export default function RoadmapDiagram({ subject, grade, chapter, onChapterProgr
     });
   }, [subtopics, subtopicProgress]);
 
-  // Generate edges based on subtopics' prerequisites
   const edges: Edge[] = useMemo(() => {
     const list: Edge[] = [];
-    
     subtopics.forEach((sub) => {
-      // Direct connection
       if (sub.prerequisites && sub.prerequisites.length > 0) {
         sub.prerequisites.forEach((preqId) => {
           list.push({
             id: `${preqId}-${sub.id}`,
             source: preqId,
             target: sub.id,
-            animated: subtopicProgress[preqId] === "done" && subtopicProgress[sub.id] !== "done",
-            style: { 
-              stroke: subtopicProgress[preqId] === "done" ? "#22c55e" : "#94a3b8", 
-              strokeWidth: 3 
-            },
-            markerEnd: { 
-              type: MarkerType.ArrowClosed, 
-              color: subtopicProgress[preqId] === "done" ? "#22c55e" : "#94a3b8" 
-            },
+            type: "smoothstep",
+            style: { stroke: "#475569", strokeWidth: 3 },
+            markerEnd: { type: MarkerType.ArrowClosed, color: "#475569", width: 20, height: 20 },
           });
         });
       } else {
-        // If it's not the first node and doesn't have a prerequisite, connect to previous node automatically
         const idx = subtopics.indexOf(sub);
         if (idx > 0) {
           const prev = subtopics[idx - 1];
@@ -153,22 +146,15 @@ export default function RoadmapDiagram({ subject, grade, chapter, onChapterProgr
             id: `${prev.id}-${sub.id}`,
             source: prev.id,
             target: sub.id,
-            animated: subtopicProgress[prev.id] === "done" && subtopicProgress[sub.id] !== "done",
-            style: { 
-              stroke: subtopicProgress[prev.id] === "done" ? "#22c55e" : "#94a3b8", 
-              strokeWidth: 2 
-            },
-            markerEnd: { 
-              type: MarkerType.ArrowClosed, 
-              color: subtopicProgress[prev.id] === "done" ? "#22c55e" : "#94a3b8" 
-            },
+            type: "smoothstep",
+            style: { stroke: "#475569", strokeWidth: 3 },
+            markerEnd: { type: MarkerType.ArrowClosed, color: "#475569", width: 20, height: 20 },
           });
         }
       }
     });
-
     return list;
-  }, [subtopics, subtopicProgress]);
+  }, [subtopics]);
 
   const [flowNodes, setFlowNodes, onNodesChange] = useNodesState(nodes);
   const [flowEdges, setFlowEdges, onEdgesChange] = useEdgesState(edges);

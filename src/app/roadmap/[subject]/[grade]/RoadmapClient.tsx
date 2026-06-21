@@ -1,9 +1,9 @@
 "use client";
 
 import { useState, useEffect, useMemo } from "react";
+import dynamic from "next/dynamic";
 import FAQAccordion from "@/components/FAQAccordion";
 import type { Chapter, ChapterStatus } from "@/lib/types";
-import RoadmapDiagram from "@/components/RoadmapDiagram";
 import { 
   AlertTriangle, 
   CheckCircle2, 
@@ -14,6 +14,15 @@ import {
   Clock,
   Flame
 } from "lucide-react";
+
+const RoadmapDiagram = dynamic(() => import("@/components/RoadmapDiagram"), {
+  ssr: false,
+  loading: () => (
+    <div className="bg-slate-50 rounded-xl p-10 text-center text-sm text-slate-400 border border-dashed border-slate-200">
+      Loading interactive roadmap diagram...
+    </div>
+  ),
+});
 
 interface Props {
   subject: string;
