@@ -1,36 +1,85 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# StudyPath 📚
+
+**Interactive subject-wise study roadmaps for school students (Grades 6–12).**
+
+Plan your study path, one topic at a time. Inspired by roadmap.sh, but for school subjects instead of developer careers.
+
+## Features
+
+- **Interactive Roadmap Diagrams** — ReactFlow-powered node trees for every chapter, with subtopics shown as connected nodes (yellow = topics, dark = checkpoints, dashed = reference info).
+- **Chapter-Wise Sidebar** — Each subject/grade shows a sidebar with all chapters, difficulty badges, exam weightage, and prerequisite warnings.
+- **Left Slider Drawer** — Click any node to open a drawer with detailed theory notes, study checklists, and curated web resource links (NCERT, GeeksforGeeks, Khan Academy, etc.).
+- **Progress Tracking** — Mark subtopics as Not Started / Learning / Done. Progress is saved locally in `localStorage` per chapter. Chapter status auto-updates when all subtopics are completed.
+- **Pre-Built Seed Data** — Grade 10 Mathematics and Science have hand-crafted, curriculum-aligned subtopic details. All other grades/subjects get dynamically generated realistic NCERT-style chapters.
+- **Practice Questions & Resources** — Dedicated pages for practice questions (expandable answers) and notes/resources per chapter.
+- **Responsive Design** — Bright, student-friendly palette with soft blues/greens, rounded cards, and full mobile support.
+
+## Tech Stack
+
+| Technology | Purpose |
+|------------|---------|
+| Next.js 14 (App Router) | Framework |
+| TypeScript | Type safety |
+| Tailwind CSS | Styling |
+| ReactFlow | Interactive node diagrams |
+| lucide-react | Icons |
+| Local JSON files | Data source (v1) |
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+# Install dependencies
+npm install
+
+# Run development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+
+# Build for production
+npm run build
+
+# Start production server
+npm start
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Visit **http://localhost:3000** (or the port shown in terminal).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Project Structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+study-path/
+├── data/                          # JSON data files
+│   ├── subjects.json              # 5 subjects with grade ranges
+│   ├── mathematics-grade-10.json  # 14 chapters (NCERT-aligned)
+│   └── science-grade-10.json      # 13 chapters (NCERT-aligned)
+├── src/
+│   ├── lib/
+│   │   ├── types.ts               # TypeScript interfaces
+│   │   └── data.ts                # Data loading + chapter enrichment
+│   ├── components/
+│   │   ├── RoadmapDiagram.tsx      # ReactFlow subtopic graph
+│   │   ├── NodeSidePanel.tsx       # Left drawer with notes/links
+│   │   ├── ProgressBar.tsx         # Animated progress bar
+│   │   └── ...                     # Navbar, Footer, Hero, etc.
+│   └── app/
+│       ├── page.tsx                # Homepage
+│       ├── subject/[subject]/      # Subject overview
+│       └── roadmap/[subject]/[grade]/
+│           ├── page.tsx            # Roadmap detail page
+│           ├── RoadmapClient.tsx    # Chapter list + main panel
+│           ├── practice/           # Practice questions
+│           └── notes/              # Notes & resources
+```
 
-## Learn More
+## Curriculum Coverage
 
-To learn more about Next.js, take a look at the following resources:
+| Subject | Grades |
+|---------|--------|
+| Mathematics | 6–12 |
+| Science | 6–12 |
+| Social Studies | 6–10 |
+| English | 6–10 |
+| Computer Science | 6–10 |
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## License
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Built for students, by learners.
